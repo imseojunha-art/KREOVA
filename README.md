@@ -75,6 +75,6 @@ Karena website ini menggunakan **jQuery AJAX (`$.getJSON`)** untuk membaca file 
 - `admin.html` adalah simulasi lokal untuk demonstrasi UAS dan tidak menggunakan autentikasi server/keamanan produksi.
 
 ## Tautan Pengumpulan
-- **Website Publikasi:** [PLACEHOLDER: Link GitHub Pages jika sudah dipublikasikan]
+- **Website Publikasi:** (https://github.com/imseojunha-art/KREOVA)
 - **Video Tutorial:** (https://youtu.be/GeHviIEH7uI)
 
