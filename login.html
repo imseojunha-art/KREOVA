@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk &amp; Daftar Akun | KREOVA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Righteous&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="login-page">
+    <section class="login-card" aria-labelledby="login-heading">
+      <div class="login-brand">
+        <img src="assets/images/kreova-logo.jpg" alt="Logo KREOVA" class="brand-logo-img" width="144" height="48">
+      </div>
+
+      <h1 id="login-heading" class="login-title">Masuk ke Sistem KREOVA</h1>
+      <p class="login-subtitle">Pilih peran akses atau buat akun simulasi Anda.</p>
+
+      <div id="login-notice" class="notice-banner" role="status" aria-live="polite" hidden></div>
+
+      <div class="role-tabs" role="tablist" aria-label="Pilihan Peran">
+        <button type="button" id="tab-user" class="role-tab is-active" role="tab" aria-selected="true" data-role="user">
+          Login User
+        </button>
+        <button type="button" id="tab-register" class="role-tab" role="tab" aria-selected="false" data-role="register">
+          Daftar Akun
+        </button>
+        <button type="button" id="tab-admin" class="role-tab" role="tab" aria-selected="false" data-role="admin">
+          Login Admin
+        </button>
+      </div>
+
+      <form id="login-form-user" class="login-form" novalidate>
+        <div class="field-wrap">
+          <label for="user-identifier" class="field-label">Email atau NIM <span class="required-mark">*</span></label>
+          <input type="text" id="user-identifier" name="userIdentifier" class="field-input" placeholder="Masukkan email atau NIM terdaftar" autocomplete="username" aria-describedby="error-user-identifier">
+          <p id="error-user-identifier" class="field-error" role="alert"></p>
+        </div>
+
+        <div class="field-wrap">
+          <label for="user-password" class="field-label">Password <span class="required-mark">*</span></label>
+          <input type="password" id="user-password" name="userPassword" class="field-input" placeholder="Masukkan password Anda" autocomplete="current-password" aria-describedby="error-user-password">
+          <p id="error-user-password" class="field-error" role="alert"></p>
+        </div>
+
+        <p id="error-user-general" class="field-error" role="alert"></p>
+
+        <button type="submit" class="btn btn-primary btn-block">Masuk sebagai User</button>
+        <a href="index.html" class="btn btn-secondary btn-block">Lanjut Tanpa Login (Tamu)</a>
+      </form>
+
+      <form id="login-form-register" class="login-form" novalidate hidden>
+        <div class="sim-info-box">
+          <strong>Simulasi Akun Lokal:</strong> Data akun disimpan di <code>localStorage</code> browser ini (tanpa XAMPP/MySQL).
+        </div>
+
+        <div class="field-wrap">
+          <label for="reg-fullname" class="field-label">Nama Lengkap <span class="required-mark">*</span></label>
+          <input type="text" id="reg-fullname" name="regFullname" class="field-input" placeholder="Masukkan nama lengkap" autocomplete="name" aria-describedby="error-reg-fullname">
+          <p id="error-reg-fullname" class="field-error" role="alert"></p>
+        </div>
+
+        <div class="field-wrap">
+          <label for="reg-nim" class="field-label">NIM <span class="required-mark">*</span></label>
+          <input type="text" id="reg-nim" name="regNim" class="field-input" inputmode="numeric" placeholder="Contoh: 2024010123" aria-describedby="error-reg-nim">
+          <p id="error-reg-nim" class="field-error" role="alert"></p>
+        </div>
+
+        <div class="field-wrap">
+          <label for="reg-email" class="field-label">Email <span class="required-mark">*</span></label>
+          <input type="email" id="reg-email" name="regEmail" class="field-input" placeholder="nama@email.com" autocomplete="email" aria-describedby="error-reg-email">
+          <p id="error-reg-email" class="field-error" role="alert"></p>
+        </div>
+
+        <div class="field-wrap">
+          <label for="reg-password" class="field-label">Password <span class="required-mark">*</span></label>
+          <input type="password" id="reg-password" name="regPassword" class="field-input" placeholder="Minimal 6 karakter" autocomplete="new-password" aria-describedby="error-reg-password">
+          <p id="error-reg-password" class="field-error" role="alert"></p>
+        </div>
+
+        <p id="error-reg-general" class="field-error" role="alert"></p>
+
+        <button type="submit" class="btn btn-primary btn-block">Buat Akun &amp; Masuk</button>
+      </form>
+
+      <form id="login-form-admin" class="login-form" novalidate hidden>
+        <div class="sim-info-box">
+          <strong>Simulasi Akses Admin (Demo UAS):</strong><br>
+          Username: <code>admin</code> | Password: <code>kreova2026</code><br>
+        </div>
+
+        <div class="field-wrap">
+          <label for="admin-username" class="field-label">Username Admin <span class="required-mark">*</span></label>
+          <input type="text" id="admin-username" name="adminUsername" class="field-input" placeholder="Masukkan username admin" autocomplete="username" aria-describedby="error-admin-username">
+          <p id="error-admin-username" class="field-error" role="alert"></p>
+        </div>
+
+        <div class="field-wrap">
+          <label for="admin-password" class="field-label">Password Admin <span class="required-mark">*</span></label>
+          <input type="password" id="admin-password" name="adminPassword" class="field-input" placeholder="Masukkan password admin" autocomplete="current-password" aria-describedby="error-admin-password">
+          <p id="error-admin-password" class="field-error" role="alert"></p>
+        </div>
+
+        <p id="error-admin-general" class="field-error" role="alert"></p>
+
+        <button type="submit" class="btn btn-primary btn-block">Masuk ke Dashboard Admin</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

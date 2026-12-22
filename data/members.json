@@ -1,0 +1,44 @@
+[
+  {
+    "id": "MBR001",
+    "name": "Raka Pratama",
+    "divisionId": "DIV001",
+    "batch": "2024",
+    "role": "Anggota Aktif"
+  },
+  {
+    "id": "MBR002",
+    "name": "Alyssa Putri",
+    "divisionId": "DIV002",
+    "batch": "2025",
+    "role": "Anggota Aktif"
+  },
+  {
+    "id": "MBR003",
+    "name": "Dimas Satrio",
+    "divisionId": "DIV003",
+    "batch": "2025",
+    "role": "Anggota Aktif"
+  },
+  {
+    "id": "MBR004",
+    "name": "Nanda Kirana",
+    "divisionId": "DIV004",
+    "batch": "2025",
+    "role": "Anggota Aktif"
+  },
+  {
+    "id": "MBR005",
+    "name": "Salsa Febriana",
+    "divisionId": "DIV005",
+    "batch": "2024",
+    "role": "Anggota Aktif"
+  },
+  {
+    "id": "MBR006",
+    "name": "Bima Ardiansyah",
+    "divisionId": "DIV001",
+    "batch": "2025",
+    "role": "Anggota Tidak Aktif"
+  }
+]

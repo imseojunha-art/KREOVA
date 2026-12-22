@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KREOVA | Student Creative Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Righteous&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <aside id="recruitment-banner" class="announcement-bar" data-status="open" aria-label="Status Rekrutmen">
+    <div class="container announcement-inner">
+      <p id="recruitment-banner-text" class="announcement-text">
+        <span class="announcement-pill">Open Recruitment KREOVA 2026</span>
+        <span>Pendaftaran anggota baru resmi dibuka: 6 Jan - 31 Jan 2026</span>
+      </p>
+      <a href="#registration" class="btn btn-accent-yellow btn-sm" id="banner-cta">Daftar Sekarang</a>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Beranda KREOVA">
+        <img src="assets/images/kreova-logo.jpg" alt="Logo KREOVA" class="brand-logo-img" width="144" height="48">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">Tentang</a></li>
+          <li><a href="#divisions" class="nav-link">Divisi</a></li>
+          <li><a href="#requirements" class="nav-link">Persyaratan &amp; FAQ</a></li>
+          <li><a href="#registration" class="nav-link">Pendaftaran</a></li>
+          <li><a href="#members" class="nav-link">Direktori</a></li>
+          <li id="nav-auth-item"><a href="login.html" class="btn btn-outline btn-sm">Masuk</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav-menu" aria-label="Buka menu navigasi">
+        <span class="menu-icon-bar" aria-hidden="true"></span>
+        <span class="menu-icon-bar" aria-hidden="true"></span>
+        <span class="menu-icon-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav-menu" class="mobile-nav" aria-label="Navigasi Mobile" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link">Tentang KREOVA</a></li>
+        <li><a href="#divisions" class="mobile-nav-link">Divisi</a></li>
+        <li><a href="#requirements" class="mobile-nav-link">Persyaratan &amp; FAQ</a></li>
+        <li><a href="#registration" class="mobile-nav-link">Formulir Pendaftaran</a></li>
+        <li><a href="#members" class="mobile-nav-link">Direktori Anggota</a></li>
+        <li id="mobile-auth-item"><a href="login.html" class="mobile-nav-link">Masuk / Daftar Akun</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-kicker">Create. Collaborate. Innovate.</p>
+          <h1 class="hero-title">Wadah Kolaborasi Mahasiswa Kreatif</h1>
+          <p class="hero-description">
+            KREOVA adalah komunitas mahasiswa yang berfokus pada pengembangan kreativitas, kolaborasi lintas bidang, keterampilan praktis, dan proyek kreatif bersama.
+          </p>
+          <div class="hero-actions">
+            <a href="#registration" class="btn btn-primary" id="hero-register-cta">Daftar Sekarang</a>
+            <a href="#about" class="btn btn-secondary">Kenali KREOVA</a>
+          </div>
+        </div>
+
+        <aside class="hero-summary-card" aria-label="Ringkasan Rekrutmen">
+          <h2 class="summary-card-title">Info Pendaftaran 2026</h2>
+          <dl class="summary-list">
+            <div class="summary-item">
+              <dt>Periode Daftar</dt>
+              <dd>6 Jan - 31 Jan 2026</dd>
+            </div>
+            <div class="summary-item">
+              <dt>Pengumuman Hasil</dt>
+              <dd>8 Feb 2026</dd>
+            </div>
+            <div class="summary-item">
+              <dt>Pilihan Divisi</dt>
+              <dd>5 Divisi Aktif</dd>
+            </div>
+            <div class="summary-item">
+              <dt>Status Awal</dt>
+              <dd>Pending / Menunggu Pemeriksaan</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section-block about-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Tentang KREOVA</h2>
+          <p class="section-subtitle">
+            Mengenal identitas, visi, misi, serta fokus kegiatan KREOVA sebagai komunitas kreatif mahasiswa.
+          </p>
+        </div>
+
+        <div class="stats-showcase" aria-label="Ringkasan Komunitas">
+          <article class="stat-tile tile-purple">
+            <span class="stat-label">Didirikan</span>
+            <strong class="stat-value">2023</strong>
+          </article>
+          <article class="stat-tile tile-yellow">
+            <span class="stat-label">Anggota Aktif</span>
+            <strong class="stat-value">120+</strong>
+          </article>
+          <article class="stat-tile tile-mint">
+            <span class="stat-label">Program</span>
+            <strong class="stat-value">15+</strong>
+          </article>
+          <article class="stat-tile tile-coral">
+            <span class="stat-label">Penghargaan</span>
+            <strong class="stat-value">8+</strong>
+          </article>
+        </div>
+
+        <div class="visi-misi-grid">
+          <article class="surface-card">
+            <h3 class="card-heading">Visi</h3>
+            <p>
+              Menjadi komunitas kreatif mahasiswa yang inovatif, kolaboratif, dan berdampak positif dalam menghasilkan karya serta proyek lintas disiplin.
+            </p>
+          </article>
+
+          <article class="surface-card">
+            <h3 class="card-heading">Misi</h3>
+            <ul class="clean-list">
+              <li>Mengembangkan potensi kreatif dan keterampilan praktis mahasiswa.</li>
+              <li>Menyediakan wadah kolaborasi terbuka antar bidang minat.</li>
+              <li>Melaksanakan program dan proyek yang relevan serta bermanfaat.</li>
+              <li>Mendorong budaya kerja tim yang suportif dan komunikatif.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="divisions" class="section-block divisions-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Divisi di KREOVA</h2>
+          <p class="section-subtitle">
+            Pilih dan pahami fokus masing-masing divisi sebelum menentukan pilihan utama maupun pilihan kedua Anda.
+          </p>
+        </div>
+
+        <div id="division-feedback" class="feedback-box" role="status" aria-live="polite" hidden></div>
+        <div id="division-list" class="divisions-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="requirements" class="section-block requirements-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Persyaratan, Alur &amp; FAQ</h2>
+          <p class="section-subtitle">
+            Simak ketentuan pendaftaran, tahapan seleksi, dan jawaban atas pertanyaan yang sering diajukan.
+          </p>
+        </div>
+
+        <div class="req-layout">
+          <article class="surface-card">
+            <h3 class="card-heading">Persyaratan Umum</h3>
+            <ul class="clean-list">
+              <li>Mahasiswa aktif Universitas Pamulang (Kampus Serang).</li>
+              <li>Memiliki minat dan komitmen di bidang kreatif atau keorganisasian.</li>
+              <li>Bersedia mengikuti seluruh rangkaian kegiatan dan koordinasi divisi.</li>
+              <li>Mampu bekerja sama dalam tim serta terbuka terhadap masukan.</li>
+              <li>Tidak perlu mengunggah dokumen berkas saat pengisian formulir awal.</li>
+            </ul>
+
+            <div class="schedule-box">
+              <div class="schedule-row">
+                <span>Periode Pendaftaran</span>
+                <strong>6 Jan - 31 Jan 2026</strong>
+              </div>
+              <div class="schedule-row">
+                <span>Pengumuman Hasil</span>
+                <strong>8 Feb 2026</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="surface-card">
+            <h3 class="card-heading">Alur Pendaftaran</h3>
+            <ol class="process-steps">
+              <li><strong>Baca informasi &amp; syarat:</strong> Pahami fokus divisi dan komitmen waktu.</li>
+              <li><strong>Isi formulir pendaftaran:</strong> Lengkapi seluruh data pribadi dan minat organisasi.</li>
+              <li><strong>Pemeriksaan oleh panitia:</strong> Data diverifikasi dan berstatus Pending.</li>
+              <li><strong>Penetapan status:</strong> Panitia memperbarui status pada dashboard simulasi.</li>
+              <li><strong>Masuk Direktori:</strong> Pendaftar berstatus Diterima tampil pada Direktori Anggota.</li>
+            </ol>
+            <div class="section-cta-wrap">
+              <a href="#registration" class="btn btn-primary">Isi Formulir Pendaftaran</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="faq-wrapper">
+          <h3 class="faq-heading">Pertanyaan yang Sering Diajukan (FAQ)</h3>
+          <div class="faq-list">
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" data-action="toggle-faq" aria-expanded="false">
+                <span>Apakah harus memiliki pengalaman organisasi sebelumnya?</span>
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>Tidak wajib. Pengalaman organisasi bersifat opsional. Kami lebih mengutamakan motivasi belajar, komitmen, dan kemauan berkolaborasi.</p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" data-action="toggle-faq" aria-expanded="false">
+                <span>Apakah boleh memilih lebih dari satu divisi?</span>
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>Ya, Anda dapat memilih satu divisi utama (wajib) dan satu divisi kedua (opsional), selama keduanya merupakan divisi yang berbeda.</p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" data-action="toggle-faq" aria-expanded="false">
+                <span>Apakah mengirim formulir berarti langsung diterima?</span>
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>Belum. Setelah formulir dikirim, status awal Anda adalah Pending (Menunggu pemeriksaan) hingga panitia menetapkan keputusan di dashboard.</p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" data-action="toggle-faq" aria-expanded="false">
+                <span>Bagaimana proses seleksi berlangsung?</span>
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>Panitia meninjau data pendaftaran, alasan bergabung, serta ketersediaan waktu Anda, lalu memperbarui status menjadi Diterima atau Tidak Diterima.</p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button type="button" class="faq-trigger" data-action="toggle-faq" aria-expanded="false">
+                <span>Kapan hasil pendaftaran diumumkan?</span>
+                <span class="faq-indicator" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>Berdasarkan jadwal simulasi saat ini, pengumuman hasil dijadwalkan pada 8 Feb 2026 dan anggota yang diterima akan muncul di Direktori Anggota.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="registration" class="section-block registration-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Formulir Pendaftaran Anggota</h2>
+          <p class="section-subtitle">
+            Lengkapi seluruh data di bawah ini dengan benar. Bidang bertanda <span class="required-mark">*</span> wajib diisi.
+          </p>
+        </div>
+
+        <div class="form-shell surface-card">
+          <div class="form-steps-bar" aria-hidden="true">
+            <span class="step-chip is-active">1. Data Pribadi</span>
+            <span class="step-chip">2. Minat Organisasi</span>
+            <span class="step-chip">3. Konfirmasi</span>
+          </div>
+
+          <div id="recruitment-closed-notice" class="alert-banner alert-closed" role="alert" hidden>
+            <strong>Pendaftaran Sedang Ditutup.</strong> Periode Open Recruitment KREOVA saat ini telah berakhir sehingga pengiriman formulir dinonaktifkan.
+          </div>
+
+          <form id="registration-form" novalidate>
+            <fieldset class="form-group-box">
+              <legend class="group-legend">1. Data Pribadi</legend>
+              <div class="form-grid-2">
+                <div class="field-wrap">
+                  <label for="fullName" class="field-label">Nama Lengkap <span class="required-mark">*</span></label>
+                  <input type="text" id="fullName" name="fullName" class="field-input" placeholder="Masukkan nama lengkap Anda" autocomplete="name" aria-describedby="error-fullName">
+                  <p id="error-fullName" class="field-error" role="alert"></p>
+                </div>
+
+                <div class="field-wrap">
+                  <label for="nim" class="field-label">NIM <span class="required-mark">*</span></label>
+                  <input type="text" id="nim" name="nim" class="field-input" inputmode="numeric" placeholder="Contoh: 2024010123" aria-describedby="helper-nim error-nim">
+                  <p id="helper-nim" class="field-helper">Gunakan angka NIM mahasiswa aktif (satu NIM hanya untuk satu pendaftaran).</p>
+                  <p id="error-nim" class="field-error" role="alert"></p>
+                </div>
+
+                <div class="field-wrap">
+                  <label for="studyProgram" class="field-label">Program Studi <span class="required-mark">*</span></label>
+                  <select id="studyProgram" name="studyProgram" class="field-input" aria-describedby="error-studyProgram">
+                    <option value="">-- Pilih Program Studi --</option>
+                    <option value="Sistem Informasi">Sistem Informasi</option>
+                    <option value="Teknik Informatika">Teknik Informatika</option>
+                    <option value="Manajemen">Manajemen</option>
+                    <option value="Akuntansi">Akuntansi</option>
+                    <option value="Ilmu Komunikasi">Ilmu Komunikasi</option>
+                    <option value="Desain Komunikasi Visual">Desain Komunikasi Visual</option>
+                    <option value="Lainnya">Lainnya</option>
+                  </select>
+                  <p id="error-studyProgram" class="field-error" role="alert"></p>
+                </div>
+
+                <div class="field-wrap">
+                  <label for="semester" class="field-label">Semester <span class="required-mark">*</span></label>
+                  <select id="semester" name="semester" class="field-input" aria-describedby="error-semester">
+                    <option value="">-- Pilih Semester --</option>
+                    <option value="1">Semester 1</option>
+                    <option value="2">Semester 2</option>
+                    <option value="3">Semester 3</option>
+                    <option value="4">Semester 4</option>
+                    <option value="5">Semester 5</option>
+                    <option value="6">Semester 6</option>
+                    <option value="7">Semester 7</option>
+                    <option value="8">Semester 8</option>
+                  </select>
+                  <p id="error-semester" class="field-error" role="alert"></p>
+                </div>
+
+                <div class="field-wrap">
+                  <label for="email" class="field-label">Email <span class="required-mark">*</span></label>
+                  <input type="email" id="email" name="email" class="field-input" placeholder="nama@email.com" autocomplete="email" aria-describedby="error-email">
+                  <p id="error-email" class="field-error" role="alert"></p>
+                </div>
+
+                <div class="field-wrap">
+                  <label for="whatsapp" class="field-label">Nomor WhatsApp <span class="required-mark">*</span></label>
+                  <input type="tel" id="whatsapp" name="whatsapp" class="field-input" placeholder="+6281234567890 atau 081234567890" autocomplete="tel" aria-describedby="helper-whatsapp error-whatsapp">
+                  <p id="helper-whatsapp" class="field-helper">Masukkan 10-15 digit nomor aktif (boleh diawali +).</p>
+                  <p id="error-whatsapp" class="field-error" role="alert"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group-box">
+              <legend class="group-legend">2. Minat Organisasi</legend>
+              <div class="form-grid-2">
+                <div class="field-wrap">
+                  <label for="primaryDivision" class="field-label">Pilihan Divisi Utama <span class="required-mark">*</span></label>
+                  <select id="primaryDivision" name="primaryDivision" class="field-input" aria-describedby="error-primaryDivision">
+                    <option value="">-- Memuat divisi... --</option>
+                  </select>
+                  <p id="error-primaryDivision" class="field-error" role="alert"></p>
+                </div>
+
+                <div class="field-wrap">
+                  <label for="secondaryDivision" class="field-label">Pilihan Divisi Kedua (Opsional)</label>
+                  <select id="secondaryDivision" name="secondaryDivision" class="field-input" aria-describedby="helper-secondaryDivision error-secondaryDivision">
+                    <option value="">-- Tidak memilih divisi kedua --</option>
+                  </select>
+                  <p id="helper-secondaryDivision" class="field-helper">Jika diisi, harus berbeda dari divisi utama.</p>
+                  <p id="error-secondaryDivision" class="field-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="field-wrap">
+                <label for="experience" class="field-label">Pengalaman Organisasi / Proyek (Opsional)</label>
+                <textarea id="experience" name="experience" class="field-input field-textarea" rows="3" placeholder="Ceritakan secara singkat pengalaman organisasi atau proyek kreatif jika ada"></textarea>
+              </div>
+
+              <div class="field-wrap">
+                <label for="motivation" class="field-label">Alasan Bergabung <span class="required-mark">*</span></label>
+                <textarea id="motivation" name="motivation" class="field-input field-textarea" rows="4" placeholder="Jelaskan alasan Anda ingin bergabung dan kontribusi yang ingin diberikan" aria-describedby="error-motivation"></textarea>
+                <p id="error-motivation" class="field-error" role="alert"></p>
+              </div>
+
+              <div class="field-wrap">
+                <span class="field-label">Ketersediaan Waktu Kegiatan <span class="required-mark">*</span></span>
+                <div id="availability-group" class="checkbox-grid" role="group" aria-label="Ketersediaan Waktu Kegiatan">
+                  <label class="checkbox-card">
+                    <input type="checkbox" name="availability" value="Senin - Rabu (Sore)">
+                    <span>Senin - Rabu (Sore)</span>
+                  </label>
+                  <label class="checkbox-card">
+                    <input type="checkbox" name="availability" value="Kamis - Jumat (Sore)">
+                    <span>Kamis - Jumat (Sore)</span>
+                  </label>
+                  <label class="checkbox-card">
+                    <input type="checkbox" name="availability" value="Sabtu (Fleksibel)">
+                    <span>Sabtu (Fleksibel)</span>
+                  </label>
+                  <label class="checkbox-card">
+                    <input type="checkbox" name="availability" value="Koordinasi Daring (Malam)">
+                    <span>Koordinasi Daring (Malam)</span>
+                  </label>
+                </div>
+                <p id="error-availability" class="field-error" role="alert"></p>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group-box">
+              <legend class="group-legend">3. Konfirmasi</legend>
+              <div class="field-wrap">
+                <label class="agreement-row" for="agreement">
+                  <input type="checkbox" id="agreement" name="agreement" aria-describedby="error-agreement">
+                  <span>Saya menyatakan bahwa seluruh data yang saya isi adalah benar dan saya bersedia mengikuti proses seleksi KREOVA. <span class="required-mark">*</span></span>
+                </label>
+                <p id="error-agreement" class="field-error" role="alert"></p>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="submit" id="submit-registration-btn" class="btn btn-primary" data-action="submit-registration">
+                Kirim Pendaftaran
+              </button>
+            </div>
+          </form>
+
+          <div id="registration-feedback" class="success-panel" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="members" class="section-block members-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Direktori Anggota KREOVA</h2>
+          <p class="section-subtitle">
+            Menampilkan anggota aktif dan pendaftar yang telah disetujui panitia. Data pribadi seperti NIM, email, dan nomor WhatsApp tidak ditampilkan demi privasi.
+          </p>
+        </div>
+
+        <div class="directory-toolbar surface-card">
+          <div class="toolbar-controls">
+            <div class="toolbar-field">
+              <label for="member-search" class="sr-only">Cari nama anggota</label>
+              <input type="search" id="member-search" class="field-input" placeholder="Cari nama anggota...">
+            </div>
+            <div class="toolbar-field">
+              <label for="member-division-filter" class="sr-only">Filter berdasarkan divisi</label>
+              <select id="member-division-filter" class="field-input">
+                <option value="">Semua Divisi</option>
+              </select>
+            </div>
+            <button type="button" id="member-reset-filter" class="btn btn-outline" data-action="reset-member-filter">Reset Filter</button>
+          </div>
+          <p id="member-count" class="result-counter">Memuat data anggota...</p>
+        </div>
+
+        <div id="member-list" class="members-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/images/kreova-logo.jpg" alt="Logo KREOVA" class="brand-logo-img footer-logo-img" width="132" height="44">
+        </div>
+        <p class="footer-note">
+          Proyek simulasi pendaftaran anggota organisasi berbasis HTML5, CSS3, JavaScript, jQuery, AJAX JSON, dan localStorage.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Navigasi</h3>
+        <ul class="footer-links">
+          <li><a href="#about">Tentang KREOVA</a></li>
+          <li><a href="#divisions">Divisi</a></li>
+          <li><a href="#requirements">Persyaratan &amp; FAQ</a></li>
+          <li><a href="#registration">Formulir Pendaftaran</a></li>
+          <li><a href="#members">Direktori Anggota</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Kontak &amp; Informasi</h3>
+        <ul class="footer-links">
+          <li>Email: kreovacommun@gmail.com</li>
+          <li>Lokasi: Universitas Pamulang (Kampus Serang)</li>
+          <li><a href="login.html">Halaman Masuk (Login)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 KREOVA - Student Creative Community. Proyek UAS Pemrograman Web 1.</p>
+    </div>
+  </footer>
+
+  <div id="division-detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="division-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="division-modal-title" class="modal-title">Detail Divisi</h2>
+        <button type="button" class="modal-close-btn" data-action="close-division-modal" aria-label="Tutup detail divisi">&times;</button>
+      </div>
+      <div id="division-detail-content" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

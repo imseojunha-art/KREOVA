@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | KREOVA Simulasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Righteous&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <a class="skip-link" href="#admin-main">Lewati ke konten admin</a>
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar" aria-label="Navigasi Admin">
+      <div class="sidebar-brand">
+        <img src="assets/images/kreova-logo.jpg" alt="Logo KREOVA" class="brand-logo-img sidebar-logo-img" width="132" height="44">
+        <span class="sidebar-badge">Admin Simulasi</span>
+        <button type="button" id="admin-mobile-toggle" class="mobile-menu-btn" aria-expanded="false" aria-controls="admin-nav-list" aria-label="Buka menu admin">
+          <span class="menu-icon-bar" aria-hidden="true"></span>
+          <span class="menu-icon-bar" aria-hidden="true"></span>
+          <span class="menu-icon-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav id="admin-nav-list" class="sidebar-nav">
+        <a href="admin.html" class="sidebar-link is-active" aria-current="page">Dashboard &amp; Pendaftar</a>
+        <a href="index.html#members" class="sidebar-link">Direktori Publik</a>
+        <a href="index.html" class="sidebar-link">Kembali ke Website Publik</a>
+        <button type="button" id="admin-logout-btn" class="sidebar-link sidebar-logout" data-action="logout-admin">Keluar (Logout)</button>
+      </nav>
+
+      <div class="sidebar-note">
+        <p><strong>Catatan Simulasi:</strong> Data dibaca dari <code>localStorage</code> browser ini (key <code>kreova_applicants_v1</code>), bukan database server bersama.</p>
+      </div>
+    </aside>
+
+    <main id="admin-main" class="admin-main">
+      <header class="admin-header">
+        <div>
+          <h1 class="admin-title">Dashboard Pendaftar</h1>
+          <p class="admin-subtitle">Kelola data pendaftar simulasi, periksa detail, ubah status, dan sinkronkan ke Direktori Anggota.</p>
+        </div>
+        <a href="index.html#registration" class="btn btn-primary btn-sm">Buka Form Pendaftaran</a>
+      </header>
+
+      <section class="stats-grid" aria-label="Statistik Pendaftar">
+        <article class="stat-card card-total">
+          <span class="stat-label">Total Pendaftar</span>
+          <strong id="stat-total" class="stat-value">0</strong>
+        </article>
+        <article class="stat-card card-pending">
+          <span class="stat-label">Menunggu Pemeriksaan</span>
+          <strong id="stat-pending" class="stat-value">0</strong>
+        </article>
+        <article class="stat-card card-approved">
+          <span class="stat-label">Diterima</span>
+          <strong id="stat-approved" class="stat-value">0</strong>
+        </article>
+        <article class="stat-card card-rejected">
+          <span class="stat-label">Tidak Diterima</span>
+          <strong id="stat-rejected" class="stat-value">0</strong>
+        </article>
+      </section>
+
+      <section class="management-panel" aria-label="Manajemen Pendaftar">
+        <div class="toolbar-card">
+          <div class="toolbar-inputs">
+            <div class="input-group">
+              <label for="applicant-search" class="sr-only">Cari nama, NIM, atau Registration ID</label>
+              <input type="search" id="applicant-search" class="field-input" placeholder="Cari nama, NIM, atau Registration ID...">
+            </div>
+
+            <div class="input-group">
+              <label for="status-filter" class="sr-only">Filter status</label>
+              <select id="status-filter" class="field-input">
+                <option value="">Semua Status</option>
+                <option value="pending">Menunggu pemeriksaan</option>
+                <option value="approved">Diterima</option>
+                <option value="rejected">Tidak diterima</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="division-filter" class="sr-only">Filter divisi</label>
+              <select id="division-filter" class="field-input">
+                <option value="">Semua Divisi</option>
+              </select>
+            </div>
+
+            <button type="button" id="admin-reset-filter" class="btn btn-outline" data-action="reset-admin-filter">Reset Filter</button>
+          </div>
+          <p id="admin-result-count" class="result-count">Memuat data...</p>
+        </div>
+
+        <div id="admin-empty-state" class="empty-state-card" hidden></div>
+
+        <div id="applicant-table-wrap" class="table-card">
+          <table class="applicants-table">
+            <thead>
+              <tr>
+                <th scope="col">Registration ID</th>
+                <th scope="col">Nama</th>
+                <th scope="col">NIM</th>
+                <th scope="col">Divisi Utama</th>
+                <th scope="col">Tanggal Daftar</th>
+                <th scope="col">Status</th>
+                <th scope="col">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="applicant-table-body"></tbody>
+          </table>
+        </div>
+
+        <div id="applicant-mobile-list" class="mobile-cards-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="applicant-detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title" hidden>
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h2 id="detail-modal-title" class="modal-title">Detail Pendaftar</h2>
+        <button type="button" class="modal-close-btn" data-action="close-detail-modal" aria-label="Tutup detail pendaftar">&times;</button>
+      </div>
+      <div id="applicant-detail-content" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="delete-confirm-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="delete-modal-title" hidden>
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h2 id="delete-modal-title" class="modal-title">Hapus Data Pendaftar?</h2>
+        <button type="button" class="modal-close-btn" data-action="cancel-delete" aria-label="Tutup konfirmasi hapus">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="delete-target-info" class="delete-target-text"></p>
+        <p class="delete-warning">Tindakan ini akan menghapus data dari <code>localStorage</code> dan tidak dapat dibatalkan dari antarmuka.</p>
+        <div class="modal-actions">
+          <button type="button" id="cancel-delete-btn" class="btn btn-secondary" data-action="cancel-delete">Batal</button>
+          <button type="button" id="confirm-delete-btn" class="btn btn-destructive" data-action="confirm-delete">Hapus</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="admin-toast" class="toast-banner" role="status" aria-live="polite" hidden>
+    <span id="admin-toast-message"></span>
+    <button type="button" class="toast-close-btn" data-action="close-toast" aria-label="Tutup notifikasi">&times;</button>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

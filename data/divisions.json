@@ -1,0 +1,102 @@
+[
+  {
+    "id": "DIV001",
+    "name": "Creative & Design",
+    "shortDescription": "Desain grafis, UI/UX, branding, komunikasi visual, dan pengembangan aset kreatif.",
+    "description": "Divisi yang berfokus pada pengembangan ide kreatif visual untuk kebutuhan internal maupun eksternal KREOVA, mulai dari identitas merek hingga antarmuka digital.",
+    "responsibilities": [
+      "Membuat materi visual untuk kegiatan dan media publikasi",
+      "Mengembangkan identitas visual dan aset digital KREOVA",
+      "Menyusun konsep desain dan prototipe sederhana"
+    ],
+    "skills": [
+      "Ketertarikan pada desain visual, UI/UX, ilustrasi, atau branding",
+      "Kemauan belajar dan menerima masukan",
+      "Kerja sama tim"
+    ],
+    "activities": [
+      "Visual campaign",
+      "Design project kolaboratif"
+    ]
+  },
+  {
+    "id": "DIV002",
+    "name": "Media & Communication",
+    "shortDescription": "Komunikasi publik, pengelolaan media sosial, dokumentasi, dan penulisan konten.",
+    "description": "Divisi yang menjembatani suara KREOVA kepada mahasiswa melalui konten informatif, kampanye media sosial, dan dokumentasi kegiatan.",
+    "responsibilities": [
+      "Menyusun konten publikasi berkala",
+      "Menulis caption, artikel singkat, atau copy promosi",
+      "Mendokumentasikan dan menyampaikan informasi kegiatan"
+    ],
+    "skills": [
+      "Komunikasi dan penulisan kreatif",
+      "Pengelolaan media sosial",
+      "Fotografi atau videografi dasar"
+    ],
+    "activities": [
+      "Editorial & social media calendar",
+      "Liputan kegiatan komunitas"
+    ]
+  },
+  {
+    "id": "DIV003",
+    "name": "Event & Partnership",
+    "shortDescription": "Perencanaan acara, operasional kegiatan, kolaborasi, dan hubungan mitra.",
+    "description": "Divisi yang merancang dan mengeksekusi berbagai program kegiatan KREOVA sekaligus membangun kolaborasi dengan komunitas maupun mitra eksternal.",
+    "responsibilities": [
+      "Menyusun rencana dan konsep kegiatan",
+      "Mengatur kebutuhan operasional acara",
+      "Menjalin komunikasi dengan calon partner atau sponsor"
+    ],
+    "skills": [
+      "Manajemen waktu dan organisasi acara",
+      "Koordinasi dan komunikasi interpersonal",
+      "Kerja tim di lapangan"
+    ],
+    "activities": [
+      "Workshop kreatif",
+      "Kolaborasi lintas komunitas"
+    ]
+  },
+  {
+    "id": "DIV004",
+    "name": "Research & Development",
+    "shortDescription": "Riset kebutuhan mahasiswa, evaluasi program, dan pengembangan ide inovasi.",
+    "description": "Divisi yang mengumpulkan insight, mengevaluasi efektivitas program, serta merancang gagasan proyek baru yang relevan bagi perkembangan mahasiswa.",
+    "responsibilities": [
+      "Mengumpulkan insight dan kebutuhan mahasiswa",
+      "Mengembangkan ide program atau proyek baru",
+      "Mengevaluasi kegiatan dan menyusun rekomendasi"
+    ],
+    "skills": [
+      "Rasa ingin tahu dan kemampuan analisis",
+      "Pemecahan masalah",
+      "Dokumentasi hasil riset"
+    ],
+    "activities": [
+      "Survei minat mahasiswa",
+      "Evaluasi dan inkubasi ide program"
+    ]
+  },
+  {
+    "id": "DIV005",
+    "name": "Human Resource",
+    "shortDescription": "Pengembangan anggota, kegiatan internal, onboarding, dan engagement.",
+    "description": "Divisi yang menjaga suasana kolaboratif di dalam KREOVA melalui proses pengenalan anggota baru, kegiatan internal, serta dukungan pengembangan diri.",
+    "responsibilities": [
+      "Membantu proses pengenalan anggota baru (onboarding)",
+      "Mengelola kegiatan internal dan kebersamaan",
+      "Mengumpulkan masukan serta membantu pengembangan anggota"
+    ],
+    "skills": [
+      "Empati dan komunikasi interpersonal",
+      "Koordinasi internal",
+      "Kerja sama tim"
+    ],
+    "activities": [
+      "Onboarding anggota baru",
+      "Internal bonding & sharing session"
+    ]
+  }
+]
