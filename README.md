@@ -2,8 +2,8 @@
 
 Proyek UAS Pemrograman Web 1  
 **Nomor Absensi / Tema:** Nomor 4 - Website Pendaftaran Anggota Organisasi  
-**Nama Mahasiswa:** [PLACEHOLDER: Isi Nama Lengkap Mahasiswa]  
-**NIM:** [PLACEHOLDER: Isi NIM Mahasiswa]
+**Nama Mahasiswa:** ALIEF HAMMAN FIRDAUSY
+**NIM:** 241091700265
 
 ## Deskripsi & Tujuan Proyek
 **KREOVA - Student Creative Community** adalah sistem informasi pendaftaran anggota organisasi kemahasiswaan berbasis web statis. Website ini terdiri dari dua area utama:
@@ -76,5 +76,5 @@ Karena website ini menggunakan **jQuery AJAX (`$.getJSON`)** untuk membaca file 
 
 ## Tautan Pengumpulan
 - **Website Publikasi:** [PLACEHOLDER: Link GitHub Pages jika sudah dipublikasikan]
-- **Video Tutorial:** [PLACEHOLDER: Link Video Tutorial]
-- **Screenshot:** [PLACEHOLDER: Tambahkan screenshot desktop & mobile setelah pengujian]
+- **Video Tutorial:** (https://youtu.be/GeHviIEH7uI)
+
